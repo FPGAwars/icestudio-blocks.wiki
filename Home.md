@@ -41,7 +41,7 @@
 
 ## Puertas lógicas
 
-| Bloque | Link | Descripción |
+| Bloque | Descarga | Descripción |
 |--------|------|-------------|
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-and.svg?sanitize=true) | [and.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/and.ice) | **Puerta AND** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23)
 
