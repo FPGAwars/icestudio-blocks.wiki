@@ -5,6 +5,7 @@
 # Colecciones
 
 * [Academia Jedi de Hardware](https://github.com/Obijuan/Academia-Jedi-Hw). Repositorio con todas las colecciones usadas en los **vídeos** de los [tutoriales de Electrónica digital para Makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Makespace madrid. Julio-2017](https://github.com/FPGAwars/workshops/tree/master/2017-07-08-makespace-madrid/makespace-17). Colección usada en el taller del Makespace madrid, en Julio de 2017
 
 # Iconos
 
