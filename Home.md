@@ -7,6 +7,7 @@
 * [Iconos](#iconos)
 * [Fábrica de bloques](#f%C3%A1brica-de-bloques)
 * [Bloques](#bloques)
+  * [Puertas lógicas](#puertas-l%C3%B3gicas)
 
 # Cursos
 
