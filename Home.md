@@ -38,4 +38,10 @@
 
 # Bloques
 
+## Puertas lógicas
+
+| Bloque | Link | Descripción |
+|--------|------|-------------|
+|  |  |
+
  
