@@ -11,6 +11,8 @@
 
 * [Electrónica digital divertida con FPGAs libres](https://github.com/Obijuan/myslides/tree/master/2018-07-UC-FPGAs-libres). Curso de verano de la Universidad de cantabria (2h)
 
+* [Diseño de sistemas digitales en Verilog usando FPGAs Libres](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres/wiki). Curso de 35h donde se enseña, de una manera eminentemente práctica, a diseñar sistemas digitales desde cero, usando la herramienta libre Icestudio y sintetizando los circuitos en la placa Icezum Alhambra, que lleva una FPGA libre. Se utiliza un enfoque maker, haciendo circuitos que integran sensores y actuadores para controlar robots educativos
+
 # Colecciones
 
 * [Academia Jedi de Hardware](https://github.com/Obijuan/Academia-Jedi-Hw). Repositorio con todas las colecciones usadas en los **vídeos** de los [tutoriales de Electrónica digital para Makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
