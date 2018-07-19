@@ -6,6 +6,7 @@
 * [Colecciones](#colecciones) 
 * [Iconos](#iconos)
 * [Fábrica de bloques](#f%C3%A1brica-de-bloques)
+* [Bloques](#bloques)
 
 # Cursos
 
