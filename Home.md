@@ -42,6 +42,6 @@
 
 | Bloque | Link | Descripción |
 |--------|------|-------------|
-|  |  |
+| ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-and.svg?sanitize=true) |  |
 
  
