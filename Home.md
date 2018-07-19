@@ -47,6 +47,10 @@
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-not.svg?sanitize=true) | [not.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/not.ice) | **Puerta NOT**. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-and.svg?sanitize=true) | [and.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/and.ice) | **Puerta AND** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-and3.svg?sanitize=true) | [and3.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/and3.ice) | **Puerta AND** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) | 
+| ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-or.svg?sanitize=true) | [or.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/or.ice) | **Puerta OR** de dos entradas. | Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
+
+
+
 
 
 
