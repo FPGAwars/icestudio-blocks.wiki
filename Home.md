@@ -51,7 +51,7 @@
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-nand.svg?sanitize=true) | [nand.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/nand.ice) | **Puerta NAND** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-nor.svg?sanitize=true) | [nor.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/nor.ice) | **Puerta NOR** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-xor.svg?sanitize=true) | [xor.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/xor.ice) | **Puerta XOR** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
-
+| ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-xnor.svg?sanitize=true) | [nor.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/nor.ice) | **Puerta XNOR** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 
 
 
