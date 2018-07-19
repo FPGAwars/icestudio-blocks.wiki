@@ -53,7 +53,28 @@
 ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-xor.svg?sanitize=true) | [xor.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/xor.ice) | **Puerta XOR** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-xnor.svg?sanitize=true) | [nor.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/nor.ice) | **Puerta XNOR** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 
+## Tablas
 
+(TODO)
 
+## Multiplexores
+
+(TODO)
+
+## Buses
+
+(TODO)
+
+## Motores
+
+(TODO)
+
+## Pegatinas
+
+## Retardo
+
+## Servos
+
+## Icebot
 
  
