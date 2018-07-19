@@ -7,6 +7,8 @@
 
 # Cursos
 
+* [Tutorial de Electrónica digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). Videotutoriales muy sencillos para inciarse en el mundo de la electrónica digital, sintetizando circuitos con Icestudio desde el primer momento
+
 * [Electrónica digital divertida con FPGAs libres](https://github.com/Obijuan/myslides/tree/master/2018-07-UC-FPGAs-libres). Curso de verano de la Universidad de cantabria (2h)
 
 # Colecciones
