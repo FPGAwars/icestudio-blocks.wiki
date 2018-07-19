@@ -28,6 +28,8 @@
 
 # Iconos
 
+* [Página INDICE de iconos para Icestudio](https://github.com/FPGAwars/icestudio-block-icons/wiki)
+
 # Fábrica de bloques
 
 # Bloques
