@@ -23,6 +23,7 @@
 * [Kéfir-I](https://github.com/set-soft/collection-kefir_i). Colección para la placa Kéfir
 * [Puertas lógicas](https://github.com/FPGAwars/collection-logic)
 * [Colección genérica](https://github.com/FPGAwars/collection-generic)
+* [Colección por defecto](https://github.com/FPGAwars/collection-default), de Icestudio
 
 # Iconos
 
