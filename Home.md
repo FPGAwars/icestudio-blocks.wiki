@@ -2,7 +2,7 @@
 
 ## Contenido
   
-* [Cursos](cursos)
+* [Cursos](#cursos)
 * [Colecciones](#colecciones) 
 
 # Cursos
