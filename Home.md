@@ -4,6 +4,7 @@
   
 * [Cursos](#cursos)
 * [Colecciones](#colecciones) 
+* [Iconos](#iconos)
 
 # Cursos
 
