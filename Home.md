@@ -22,6 +22,7 @@
 * [Don Bosco](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/wiki). Colección utilizada en el curso de FPGAs libres dado en el **Centro Integrado de Formación Profesional Don Bosco**, en Junio del 2017
 * [Kéfir-I](https://github.com/set-soft/collection-kefir_i). Colección para la placa Kéfir
 * [Puertas lógicas](https://github.com/FPGAwars/collection-logic)
+* [Colección genérica](https://github.com/FPGAwars/collection-generic)
 
 # Iconos
 
