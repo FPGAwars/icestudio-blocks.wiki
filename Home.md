@@ -33,6 +33,9 @@
 
 # Fábrica de bloques
 
+* [Página índice de la Fábrica de bloques](https://obijuan.github.io/iceFactory/index.html)
+* [Fábrica de tablas](https://obijuan.github.io/iceFactory/icetable/icetable.html)
+
 # Bloques
 
  
