@@ -7,6 +7,8 @@
 
 # Cursos
 
+* [Electrónica digital divertida con FPGAs libres](https://github.com/Obijuan/myslides/tree/master/2018-07-UC-FPGAs-libres). Curso de verano de la Universidad de cantabria (2h)
+
 # Colecciones
 
 * [Academia Jedi de Hardware](https://github.com/Obijuan/Academia-Jedi-Hw). Repositorio con todas las colecciones usadas en los **vídeos** de los [tutoriales de Electrónica digital para Makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
