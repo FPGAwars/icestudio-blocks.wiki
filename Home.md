@@ -1,6 +1,8 @@
 # Índice de recursos para Icestudio
 
 ## Contenido
+  
+* [Colecciones](#colecciones) 
 
 # Colecciones
 
