@@ -9,7 +9,7 @@
 * [Bloques](#bloques)
   * [Puertas lógicas](#puertas-l%C3%B3gicas)
   * [Tablas](#tablas)
-  * [Cursos](#cursos)
+  * [Bloques cursos](#bloques-cursos)
 
 # Cursos
 
@@ -64,7 +64,7 @@
 
 (TODO)
 
-## Cursos
+## Bloques cursos
 
 | Bloque | Descarga | Descripción |
 |--------|----------|-------------|
