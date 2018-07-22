@@ -9,6 +9,7 @@
 * [Bloques](#bloques)
   * [Puertas lógicas](#puertas-l%C3%B3gicas)
   * [Tablas](#tablas)
+  * [Cursos](#cursos)
 
 # Cursos
 
@@ -62,6 +63,14 @@
 ## Tablas
 
 (TODO)
+
+## Cursos
+
+| Bloque | Descarga | Descripción |
+|--------|----------|-------------|
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Courses/blocks/block-First-course.svg?sanitize=true) | [First-course.ice](https://github.com/fgcoca/FPGAs/blob/master/Courses/blocks/First-course.ice) | **Primer curso** de la Academia Jedi de Hardware) |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Courses/blocks/block-Second-course.svg?sanitize=true) | [Second-course.ice](https://github.com/fgcoca/FPGAs/blob/master/Courses/blocks/Second-course.ice) | **Segundo curso** de la Academia Jedi de Hardware) |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Courses/blocks/block-Third-course.svg?sanitize=true) | [Third-course.ice](https://github.com/fgcoca/FPGAs/blob/master/Courses/blocks/Third-course.ice) | **Tercer curso** de la Academia Jedi de Hardware) |
 
 ## Multiplexores
 
