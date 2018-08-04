@@ -60,6 +60,12 @@
 | ![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/block-xnor.svg?sanitize=true) | [nor.ice](https://github.com/Obijuan/Academia-Jedi-Hw/raw/master/Academia-Jedi-HW-23/blocks/Comb/Puertas/nor.ice) | **Puerta XNOR** de dos entradas. Colección: [Academia-Jedi-HW-23](https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-HW-23) |
 | ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/bloques/block-xnor3.svg?sanitize=true) | [xnor3.ice](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/bloques/xnor3.ice) | **Puerta XNOR** de 3 entradas |
 
+## Biestables 
+
+Bloque | Descarga | Descripción
+-------|----------|------------
+![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/Block-FF-SR.svg?sanitize=true) | | Biestable con entradas de set y reset síncronas
+
 ## Tablas
 
 (TODO)
