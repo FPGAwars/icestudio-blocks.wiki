@@ -64,7 +64,7 @@
 
 Bloque | Descarga | Descripción
 -------|----------|------------
-![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/Block-FF-SR.svg?sanitize=true) | | Biestable con entradas de set y reset síncronas
+![](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/Block-FF-SR.svg?sanitize=true) | | Biestable con entradas de **set** y **reset** síncronas
 
 ## Tablas
 
