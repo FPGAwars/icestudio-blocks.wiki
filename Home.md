@@ -34,6 +34,10 @@ iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-
 * [Colección genérica](https://github.com/FPGAwars/collection-generic)
 * [Colección por defecto](https://github.com/FPGAwars/collection-default), de Icestudio
 
+# Documentación varia
+
+* [Wiki en github de Jose Picó](https://github.com/jospicant/IceStudio/wiki): Notas, ejemplo, proyectos, etc, realizados por [Jose Picó](https://github.com/jospicant)
+
 # Iconos
 
 * [Página INDICE de iconos para Icestudio](https://github.com/FPGAwars/icestudio-block-icons/wiki)
