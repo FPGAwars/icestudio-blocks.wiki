@@ -78,11 +78,13 @@ Bloque | Descarga | Descripción
 ### Tablas 3 bits
 
 Tabla-hex-3-1
-Tabla-hex-3-1
-Tabla-hex-3-1
-Tabla-hex-3-1
-Tabla-hex-3-1
-Tabla-hex-3-1
+Tabla-hex-3-2
+Tabla-hex-3-3
+Tabla-hex-3-4
+Tabla-hex-3-5
+Tabla-hex-3-6
+Tabla-hex-3-7
+Tabla-hex-3-8
 
 ## Bloques cursos
 
