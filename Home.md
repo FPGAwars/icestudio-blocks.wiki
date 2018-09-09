@@ -77,14 +77,14 @@ Bloque | Descarga | Descripción
 
 ### Tablas 3 bits
 
-Tabla-hex-3-1
-Tabla-hex-3-2
-Tabla-hex-3-3
-Tabla-hex-3-4
-Tabla-hex-3-5
-Tabla-hex-3-6
-Tabla-hex-3-7
-Tabla-hex-3-8
+* Tabla-hex-3-1
+* Tabla-hex-3-2
+* Tabla-hex-3-3
+* Tabla-hex-3-4
+* Tabla-hex-3-5
+* Tabla-hex-3-6
+* Tabla-hex-3-7
+* Tabla-hex-3-8
 
 ## Bloques cursos
 
@@ -99,12 +99,27 @@ Tabla-hex-3-8
 (TODO)
 
 ## Buses
+### 02_bits
+* Agregador
+* Separador
+### 03_bits
+* Agregador
+* Separador
+### 04_bits
+* Agregador
+* Agregador4
+* Separador
+* Separador4
 
-(TODO)
+### 08_bits
+* Agregador
+* Agregador8
+* Separador
+* Separador8
 
 ## Motores
 
-(TODO)
+* stepper
 
 ## Pegatinas
 
@@ -112,6 +127,11 @@ Tabla-hex-3-8
 
 ## Servos
 
+## Interruptores
+* 1 bit
+* 2 bit
+* 3 bit
+* 4 bit
 ## Icebot
 
  
