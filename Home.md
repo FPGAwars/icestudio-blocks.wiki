@@ -75,7 +75,14 @@ Bloque | Descarga | Descripción
 
 ## Tablas
 
-(TODO)
+### Tablas 3 bits
+
+Tabla-hex-3-1
+Tabla-hex-3-1
+Tabla-hex-3-1
+Tabla-hex-3-1
+Tabla-hex-3-1
+Tabla-hex-3-1
 
 ## Bloques cursos
 
