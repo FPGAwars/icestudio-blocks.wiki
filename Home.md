@@ -47,6 +47,11 @@ iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-
 * [Página índice de la Fábrica de bloques](https://obijuan.github.io/iceFactory/index.html)
 * [Fábrica de tablas](https://obijuan.github.io/iceFactory/icetable/icetable.html)
 
+# Periféricos
+  * **LEDs**
+    * [Tutorial 8: Pines y LEDs externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
+    * [Tutorial 13: Periféricos: LEDs externos y zumbadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-13:-Perif%C3%A9ricos:-Leds-externos-y-zumbadores)
+
 # Bloques
 
 ## Puertas lógicas
