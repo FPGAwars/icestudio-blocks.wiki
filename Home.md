@@ -6,6 +6,7 @@
 * [Colecciones](#colecciones) 
 * [Iconos](#iconos)
 * [Fábrica de bloques](#f%C3%A1brica-de-bloques)
+* [Perifericos](#perif%C3%A9ricos)
 * [Bloques](#bloques)
   * [Puertas lógicas](#puertas-l%C3%B3gicas)
   * [Tablas](#tablas)
