@@ -24,8 +24,7 @@
 
 # Colecciones
 
-* [
-iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-iPxs/wiki). Manejo de la VGA. Por Sergio Cuenca
+* [iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-iPxs/wiki). Manejo de la VGA. Por Sergio Cuenca
 
 * [Academia Jedi de Hardware](https://github.com/Obijuan/Academia-Jedi-Hw). Repositorio con todas las colecciones usadas en los **vídeos** de los [tutoriales de Electrónica digital para Makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [Makespace madrid. Julio-2017](https://github.com/FPGAwars/workshops/tree/master/2017-07-08-makespace-madrid/makespace-17). Colección usada en el taller del Makespace madrid, en Julio de 2017
@@ -53,6 +52,10 @@ iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-
     * [Tutorial 4: Mi primer circuito. Encendiendo un LED](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-4:-Mi-primer-circuito.-Encendiendo-un-led)
     * [Tutorial 8: Pines y LEDs externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
     * [Tutorial 13: Periféricos: LEDs externos y zumbadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-13:-Perif%C3%A9ricos:-Leds-externos-y-zumbadores)
+  * **Potenciómetro**
+    * [Vídeo en youtube](https://www.youtube.com/watch?v=tndlcNiRILY)
+    * [Ejemplo para icestudio](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres/tree/master/Colecciones/CTIF-MadridCap-6/examples/03-ADC)
+    * [Bloque ADC](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres/tree/master/Colecciones/CTIF-MadridCap-6/blocks/Varios/ADC)
 
 
 # Bloques
