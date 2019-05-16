@@ -24,6 +24,8 @@
 
 # Colecciones
 
+* [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi). Es la colección más actualizada, con los bloques de los tutoriales y los cuadernos técnicos
+
 * [FP. Mantenimiento electrónico ](https://github.com/ionhsFP/Coleccion-FPGA-Icestudio). Recopilación de componentes para usar en el ciclo de FP de Mantenimiento Electrónico. Por Ion Hernández del CIFP Don Bosco
 
 * [iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-iPxs/wiki). Manejo de la VGA. Por Sergio Cuenca
