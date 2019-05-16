@@ -43,6 +43,8 @@
 
 # Documentación varia
 
+* [Hybrid bio-inspired architecture for robots using open source FPGAs](https://github.com/jcarolinares/fpga-biorobots). Trabajo fin de máster de Julián Caro Linares
+
 * [The enigma project](https://github.com/jcarolinares/the_enigma_project). Por Julián Caro Linares
   * [Diapositivas (PDF)](https://github.com/jcarolinares/the_enigma_project/raw/master/workshops/the_enigma_project_workshop_slides.pdf)
 
