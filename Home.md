@@ -23,6 +23,7 @@
 
 # Artículos científicos, TFG, TFM
 
+* Artículo: [Yosys+nextpnr: an Open Source Framework from Verilog to Bitstream for Commercial FPGAs](https://arxiv.org/abs/1903.10407). David Shah, Eddie Hung, Clifford Wolf, Serge Bazanski, Dan Gisselquist, Miodrag Milanovic
 * TFG: [Implementación de una ALU en una FPGA](https://github.com/minicatsCB/FPGA). María Isabel Díaz Galiano. Director: José Jesús García Rueda. Universidad Camilo José Cela
 * TFM: [Hybrid bio-inspired architecture for robots using open source FPGAs](https://github.com/jcarolinares/fpga-biorobots). Trabajo fin de máster de Julián Caro Linares. UPM
 * Artículo: [Control System in Open-Source FPGA for a Self-Balancing Robot](https://www.mdpi.com/2079-9292/8/2/198/pdf-vor). Juan Ordóñez Cerezo. UGR
