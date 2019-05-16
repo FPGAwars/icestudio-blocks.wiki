@@ -20,9 +20,10 @@
 * [Diseño de sistemas digitales en Verilog usando FPGAs Libres](https://github.com/Obijuan/CTIF-Madrid-2018-FPGAs-Libres/wiki).  CTIF Madrid Capital. 21h
 * [Curso de Electrónica digital para makers, con FPGAs libres](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/wiki). Centro Integrado de Formación Profesional Don Bosco. 35h
 
-# Artículos científicos
+# Artículos científicos, TFG, TFM
 
-* [Control System in Open-Source FPGA for a Self-Balancing Robot](https://www.mdpi.com/2079-9292/8/2/198/pdf-vor). Juan Ordóñez Cerezo
+* Artículo: [Control System in Open-Source FPGA for a Self-Balancing Robot](https://www.mdpi.com/2079-9292/8/2/198/pdf-vor). Juan Ordóñez Cerezo
+* TFG: [Control System in Open-Source FPGA for a Self-Balancing Robot](https://github.com/RoboticsURJC-students/2017-tfg-juan-ordonez). Juan Ordóñez Cerezo
 
 # Colecciones
 
