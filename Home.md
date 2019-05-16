@@ -24,6 +24,8 @@
 
 * Artículo: [Control System in Open-Source FPGA for a Self-Balancing Robot](https://www.mdpi.com/2079-9292/8/2/198/pdf-vor). Juan Ordóñez Cerezo
 * TFG: [Control System in Open-Source FPGA for a Self-Balancing Robot](https://github.com/RoboticsURJC-students/2017-tfg-juan-ordonez). Juan Ordóñez Cerezo
+* Artículo: Julián Caro, Antonio Barrientos, and Enric Mayas. Hybrid bio-inspired architecture for walking robots through central pattern generators using open source fpgas. In Intelligent Robots and Systems, 2018.(IROS 2018).
+2018 IEEE/RSJ International Conference on, volume -, pages –. IEEE, 2018.
 
 # Colecciones
 
