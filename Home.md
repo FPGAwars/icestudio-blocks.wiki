@@ -34,11 +34,8 @@
 # Colecciones
 
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi). Es la colección más actualizada, con los bloques de los tutoriales y los cuadernos técnicos 
-
 * [FP. Mantenimiento electrónico ](https://github.com/ionhsFP/Coleccion-FPGA-Icestudio). Recopilación de componentes para usar en el ciclo de FP de Mantenimiento Electrónico. Por Ion Hernández del CIFP Don Bosco
-
 * [iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-iPxs/wiki). Manejo de la VGA. Por Sergio Cuenca
-
 * [Academia Jedi de Hardware](https://github.com/Obijuan/Academia-Jedi-Hw). Repositorio con todas las colecciones usadas en los **vídeos** de los [tutoriales de Electrónica digital para Makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [Makespace madrid. Julio-2017](https://github.com/FPGAwars/workshops/tree/master/2017-07-08-makespace-madrid/makespace-17). Colección usada en el taller del Makespace madrid, en Julio de 2017
 * [Don Bosco](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/wiki). Colección utilizada en el curso de FPGAs libres dado en el **Centro Integrado de Formación Profesional Don Bosco**, en Junio del 2017
@@ -50,10 +47,8 @@
 # Documentación varia
 
 * [Hybrid bio-inspired architecture for robots using open source FPGAs](https://github.com/jcarolinares/fpga-biorobots). Trabajo fin de máster de Julián Caro Linares
-
 * [The enigma project](https://github.com/jcarolinares/the_enigma_project). Por Julián Caro Linares
   * [Diapositivas (PDF)](https://github.com/jcarolinares/the_enigma_project/raw/master/workshops/the_enigma_project_workshop_slides.pdf)
-
 * [Wiki en github de Jose Picó](https://github.com/jospicant/IceStudio/wiki): Notas, ejemplo, proyectos, etc, realizados por [Jose Picó](https://github.com/jospicant)
 
 * [Podcast: Robótica y FPGAs libres con Julian Caro Linares](https://programarfacil.com/podcast/robotica-fpgas-libres/)
