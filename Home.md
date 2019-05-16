@@ -46,7 +46,7 @@
 
 # Documentación varia
 
-* [Hybrid bio-inspired architecture for robots using open source FPGAs](https://github.com/jcarolinares/fpga-biorobots). Trabajo fin de máster de Julián Caro Linares
+* [Cuaderno sobre comunicación y control por infrarrojos utilizando las placas Icezum Alhambra y Alhambra II](https://github.com/makerventura/FPGAs_Infrarrojos-Comunicacion-y-Control). Por MakerVentura
 * [The enigma project](https://github.com/jcarolinares/the_enigma_project). Por Julián Caro Linares
   * [Diapositivas (PDF)](https://github.com/jcarolinares/the_enigma_project/raw/master/workshops/the_enigma_project_workshop_slides.pdf)
 * [Wiki en github de Jose Picó](https://github.com/jospicant/IceStudio/wiki): Notas, ejemplo, proyectos, etc, realizados por [Jose Picó](https://github.com/jospicant)
