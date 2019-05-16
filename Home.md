@@ -26,10 +26,11 @@
 * TFG: [Control System in Open-Source FPGA for a Self-Balancing Robot](https://github.com/RoboticsURJC-students/2017-tfg-juan-ordonez). Juan Ordóñez Cerezo
 * Artículo: Julián Caro, Antonio Barrientos, and Enric Mayas. Hybrid bio-inspired architecture for walking robots through central pattern generators using open source fpgas. In Intelligent Robots and Systems, 2018.(IROS 2018).
 2018 IEEE/RSJ International Conference on, volume -, pages –. IEEE, 2018.
+* TFM: "DESARROLLO DE LABORATORIO REMOTO DE LA FPGA LIBRE ICEZUM ALHAMBRA". María Desamparados Hernaiz. Director: Sergio Martín Gutierrez. UNED ([PDF](https://www.dropbox.com/s/rb8sv0benj01zyr/PFM_DESARROLLO%20DE%20LABORATORIO%20REMOTO%20DE%20LA%20FPGA%20LIBRE%20ICEZUM%20ALHAMBRA.pdf?dl=0))
 
 # Colecciones
 
-* [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi). Es la colección más actualizada, con los bloques de los tutoriales y los cuadernos técnicos
+* [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi). Es la colección más actualizada, con los bloques de los tutoriales y los cuadernos técnicos 
 
 * [FP. Mantenimiento electrónico ](https://github.com/ionhsFP/Coleccion-FPGA-Icestudio). Recopilación de componentes para usar en el ciclo de FP de Mantenimiento Electrónico. Por Ion Hernández del CIFP Don Bosco
 
