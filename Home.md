@@ -28,6 +28,8 @@
 2018 IEEE/RSJ International Conference on, volume -, pages –. IEEE, 2018.
 * TFM: "DESARROLLO DE LABORATORIO REMOTO DE LA FPGA LIBRE ICEZUM ALHAMBRA". María Desamparados Hernaiz. Director: Sergio Martín Gutierrez. UNED ([PDF](https://www.dropbox.com/s/rb8sv0benj01zyr/PFM_DESARROLLO%20DE%20LABORATORIO%20REMOTO%20DE%20LA%20FPGA%20LIBRE%20ICEZUM%20ALHAMBRA.pdf?dl=0))
 * TFG: [Aplicación de la placa FPGA IceZUM Alhambraen prácticas de laboratorio de automatización de sistemas](http://repositori.uji.es/xmlui/bitstream/handle/10234/179633/TFG%20Andrei%20Balean.pdf?sequence=1&isAllowed=y), Andrei Balean. DIRECTOR: Julio Ariel Romero Pérez. UJI
+* Artículo: [Migración de prácticas a una plataforma de hardware reconfigurable en la asignatura de Tecnología y Organización de Computadores](https://docplayer.es/71927313-Migracion-de-practicas-a-una-plataforma-de-hardware-reconfigurable-en-la-asignatura-de-tecnologia-y-organizacion-de-computadores.html). Jorge Manuel Machado Cano, Eduardo Ros Vidal, Manuel Rodríguez-Álvarez, Jesús González Peñalver, Pedro Jesús Martín Smith
+
 
 # Colecciones
 
