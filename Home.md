@@ -50,6 +50,7 @@
 
 # Documentación varia
 
+* [FPGA_PulseIn](https://github.com/jospicant/FPGA_PulseIn/wiki). Medición del ancho de un pulso
 * [Cuaderno sobre comunicación y control por infrarrojos utilizando las placas Icezum Alhambra y Alhambra II](https://github.com/makerventura/FPGAs_Infrarrojos-Comunicacion-y-Control). Por MakerVentura
 * [The enigma project](https://github.com/jcarolinares/the_enigma_project). Por Julián Caro Linares
   * [Diapositivas (PDF)](https://github.com/jcarolinares/the_enigma_project/raw/master/workshops/the_enigma_project_workshop_slides.pdf)
