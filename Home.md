@@ -31,7 +31,7 @@
 * TFG: [Control System in Open-Source FPGA for a Self-Balancing Robot](https://github.com/RoboticsURJC-students/2017-tfg-juan-ordonez). Juan Ordóñez Cerezo
 * Artículo: Julián Caro, Antonio Barrientos, and Enric Mayas. Hybrid bio-inspired architecture for walking robots through central pattern generators using open source fpgas. In Intelligent Robots and Systems, 2018.(IROS 2018).
 2018 IEEE/RSJ International Conference on, volume -, pages –. IEEE, 2018.
-* TFM: "DESARROLLO DE LABORATORIO REMOTO DE LA FPGA LIBRE ICEZUM ALHAMBRA". María Desamparados Hernaiz. Director: Sergio Martín Gutierrez. UNED ([PDF](https://www.dropbox.com/s/rb8sv0benj01zyr/PFM_DESARROLLO%20DE%20LABORATORIO%20REMOTO%20DE%20LA%20FPGA%20LIBRE%20ICEZUM%20ALHAMBRA.pdf?dl=0))
+* TFM: "DESARROLLO DE LABORATORIO REMOTO DE LA FPGA LIBRE ICEZUM ALHAMBRA". María Desamparados Hernaiz. Director: Sergio Martín Gutierrez. UNED ([PDF](https://github.com/FPGAwars/icestudio-blocks/raw/master/wiki/PDF/PFM_DESARROLLO%20DE%20LABORATORIO%20REMOTO%20DE%20LA%20FPGA%20LIBRE%20ICEZUM%20ALHAMBRA_sinCV.pdf))
 * TFG: [Aplicación de la placa FPGA IceZUM Alhambraen prácticas de laboratorio de automatización de sistemas](http://repositori.uji.es/xmlui/bitstream/handle/10234/179633/TFG%20Andrei%20Balean.pdf?sequence=1&isAllowed=y), Andrei Balean. DIRECTOR: Julio Ariel Romero Pérez. UJI
 * Artículo: [Migración de prácticas a una plataforma de hardware reconfigurable en la asignatura de Tecnología y Organización de Computadores](https://docplayer.es/71927313-Migracion-de-practicas-a-una-plataforma-de-hardware-reconfigurable-en-la-asignatura-de-tecnologia-y-organizacion-de-computadores.html). Jorge Manuel Machado Cano, Eduardo Ros Vidal, Manuel Rodríguez-Álvarez, Jesús González Peñalver, Pedro Jesús Martín Smith
 
