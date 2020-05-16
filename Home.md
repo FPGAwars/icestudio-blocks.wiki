@@ -51,6 +51,8 @@
 
 # Documentación varia
 
+* [Pulse Width (Measurement) Tool](http://www.rocketmanrc.com/pulsewidthtool.html). Rick MacDonald
+* [Getting started with FPGA](http://www.rocketmanrc.com/downloads/MakerFaire2019FPGAsPresentation.pdf). Makerfaire 2019. Rick MacDonald
 * [Máquinas de estado finitas. Desde QFSM a Icestudio](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/04_Qfsm-a-Icestudio). Jose Pico
 * [FPGA_PulseIn](https://github.com/jospicant/FPGA_PulseIn/wiki). Medición del ancho de un pulso
 * [Cuaderno sobre comunicación y control por infrarrojos utilizando las placas Icezum Alhambra y Alhambra II](https://github.com/makerventura/FPGAs_Infrarrojos-Comunicacion-y-Control). Por MakerVentura
