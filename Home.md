@@ -23,6 +23,7 @@
 
 # Artículos científicos, TFG, TFM
 
+* TFG: [ FPGA libre Alhambra II como herramienta de aprendizaje para la electrónica digital](http://www.repositorio.usac.edu.gt/13571/). Jorge Mario López Monterroso. Mayo-2020. Facultad de Ingeniería. Universidad de Guatemala. [PDF](http://www.repositorio.usac.edu.gt/13571/1/Jorge%20Mario%20L%C3%B3pez%20Monterroso.pdf)
 * TFG: [Disseny i implementació de circuits digitals basats en l’ús d’eines de Hw/Sw lliure](https://repositori.udl.cat/bitstream/handle/10459.1/64752/pfontovam.pdf?sequence=1&isAllowed=y). Universidad de Lleida. Pau Fontova Musté. Directores: Albert Saizvela y Concepció Roig Mateu. Septiembre 2018
 * Artículo: [Yosys+nextpnr: an Open Source Framework from Verilog to Bitstream for Commercial FPGAs](https://arxiv.org/abs/1903.10407). David Shah, Eddie Hung, Clifford Wolf, Serge Bazanski, Dan Gisselquist, Miodrag Milanovic
 * TFG: [Implementación de una ALU en una FPGA](https://github.com/minicatsCB/FPGA). María Isabel Díaz Galiano. Director: José Jesús García Rueda. Universidad Camilo José Cela
