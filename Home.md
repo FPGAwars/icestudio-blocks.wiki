@@ -46,7 +46,7 @@
 * [Makespace madrid. Julio-2017](https://github.com/FPGAwars/workshops/tree/master/2017-07-08-makespace-madrid/makespace-17). Colección usada en el taller del Makespace madrid, en Julio de 2017
 * [Don Bosco](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/wiki). Colección utilizada en el curso de FPGAs libres dado en el **Centro Integrado de Formación Profesional Don Bosco**, en Junio del 2017
 * [Kéfir-I](https://github.com/set-soft/collection-kefir_i). Colección para la placa Kéfir
-* [Visera](https://github.com/migrassi/Visera). Info y Colección para la placa Visera
+* [Visera](https://github.com/migrassi/Visera). Info y Colección para la placa Visera (Extensión para iCE40-HX8K)
 * [Puertas lógicas](https://github.com/FPGAwars/collection-logic)
 * [Colección genérica](https://github.com/FPGAwars/collection-generic)
 * [Colección por defecto](https://github.com/FPGAwars/collection-default), de Icestudio
