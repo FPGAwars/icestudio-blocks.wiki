@@ -55,6 +55,7 @@
 
 # Documentación varia
 
+* [An I2C slave on an ICE40 FPGA](https://www.chrisbot.com/ice40-i2c/). Chris Courson
 * [Pulse Width (Measurement) Tool](http://www.rocketmanrc.com/pulsewidthtool.html). Rick MacDonald
 * [Getting started with FPGA](http://www.rocketmanrc.com/downloads/MakerFaire2019FPGAsPresentation.pdf). Makerfaire 2019. Rick MacDonald
 * [Máquinas de estado finitas. Desde QFSM a Icestudio](https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki/04_Qfsm-a-Icestudio). Jose Pico
