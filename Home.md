@@ -23,6 +23,7 @@
 
 # Artículos científicos, TFG, TFM
 
+* CHAVARRÍA-DOMÍNGUEZ, Benjamín, CHAVARRÍA-DOMÍNGUEZ, Fernando, JIMENEZ-SILVA, J. Isidro y ALVAREZ-MARTINEZ, Luis F. [Desarrollo y programación de señales de conmutación para inversor trifásico basadas en técnicas SPWM e implantadas en una FPGA](https://www.ecorfan.org/spain/researchjournals/Tecnologia_Informatica/vol3num8/Revista_de_Tecnolog%C3%ADa_Inform%C3%A1tica_V3_N8_4.pdf). Revista de Tecnología Informática. 2019. 3-8: 17-23. Centro Nacional de Investigación y Desarrollo Tecnológico, Departamento de Ingeniería Electrónica. México
 * TFG: [ FPGA libre Alhambra II como herramienta de aprendizaje para la electrónica digital](http://www.repositorio.usac.edu.gt/13571/). Jorge Mario López Monterroso. Mayo-2020. Facultad de Ingeniería. Universidad de Guatemala. [PDF](http://www.repositorio.usac.edu.gt/13571/1/Jorge%20Mario%20L%C3%B3pez%20Monterroso.pdf)
 * TFG: [Disseny i implementació de circuits digitals basats en l’ús d’eines de Hw/Sw lliure](https://repositori.udl.cat/bitstream/handle/10459.1/64752/pfontovam.pdf?sequence=1&isAllowed=y). Universidad de Lleida. Pau Fontova Musté. Directores: Albert Saizvela y Concepció Roig Mateu. Septiembre 2018
 * Artículo: [Yosys+nextpnr: an Open Source Framework from Verilog to Bitstream for Commercial FPGAs](https://arxiv.org/abs/1903.10407). David Shah, Eddie Hung, Clifford Wolf, Serge Bazanski, Dan Gisselquist, Miodrag Milanovic
