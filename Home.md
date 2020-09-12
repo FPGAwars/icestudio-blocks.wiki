@@ -55,6 +55,7 @@
 
 # Documentación varia
 
+* [Tutorial: I2C sólo escritura](https://github.com/Democrito/I2C_only_write). Demócrito
 * [An I2C slave on an ICE40 FPGA](https://www.chrisbot.com/ice40-i2c/). Chris Courson
 * [Pulse Width (Measurement) Tool](http://www.rocketmanrc.com/pulsewidthtool.html). Rick MacDonald
 * [Getting started with FPGA](http://www.rocketmanrc.com/downloads/MakerFaire2019FPGAsPresentation.pdf). Makerfaire 2019. Rick MacDonald
