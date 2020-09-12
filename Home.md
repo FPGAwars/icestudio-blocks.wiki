@@ -41,7 +41,13 @@
 
 # Colecciones
 
+* [iceRok](https://github.com/FPGAwars/iceRok). Analizador lógico: captura de señales
+* [iceMeasure](https://github.com/FPGAwars/iceMeasure). Medición de ciclos y tiempos en tus circuitos
+* [iceFF](https://github.com/FPGAwars/iceFF). Biestables
+* [iceMem](https://github.com/FPGAwars/iceMem). Memorias y registros
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi). Es la colección más actualizada, con los bloques de los tutoriales y los cuadernos técnicos 
+* [stdio](https://github.com/FPGAwars/Collection-stdio). Entrada/salida hardware
+* [LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection). Biblioteca de componentes virtuales
 * [FP. Mantenimiento electrónico ](https://github.com/ionhsFP/Coleccion-FPGA-Icestudio). Recopilación de componentes para usar en el ciclo de FP de Mantenimiento Electrónico. Por Ion Hernández del CIFP Don Bosco
 * [iPXS: iceStudio PiXelStream collection](https://github.com/sergicuen/collection-iPxs/wiki). Manejo de la VGA. Por Sergio Cuenca
 * [Academia Jedi de Hardware](https://github.com/Obijuan/Academia-Jedi-Hw). Repositorio con todas las colecciones usadas en los **vídeos** de los [tutoriales de Electrónica digital para Makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
