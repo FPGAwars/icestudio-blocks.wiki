@@ -39,6 +39,9 @@
 * TFG: [Aplicación de la placa FPGA IceZUM Alhambraen prácticas de laboratorio de automatización de sistemas](http://repositori.uji.es/xmlui/bitstream/handle/10234/179633/TFG%20Andrei%20Balean.pdf?sequence=1&isAllowed=y), Andrei Balean. DIRECTOR: Julio Ariel Romero Pérez. UJI
 * Artículo: [Migración de prácticas a una plataforma de hardware reconfigurable en la asignatura de Tecnología y Organización de Computadores](https://docplayer.es/71927313-Migracion-de-practicas-a-una-plataforma-de-hardware-reconfigurable-en-la-asignatura-de-tecnologia-y-organizacion-de-computadores.html). Jorge Manuel Machado Cano, Eduardo Ros Vidal, Manuel Rodríguez-Álvarez, Jesús González Peñalver, Pedro Jesús Martín Smith
 
+# Noticias
+
+* [Open hardware lets Lleida students finish work during Covid-19 lockdown](https://joinup.ec.europa.eu/collection/open-source-observatory-osor/news/industrial-electronics). Observatorio Open Source de la Unión Europea  
 
 # Colecciones
 
