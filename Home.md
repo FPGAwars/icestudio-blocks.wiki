@@ -4,6 +4,7 @@
   
 * [Cursos](#cursos)
 * [Artículos científicos, TFG, TFM](#art%C3%ADculos-cient%C3%ADficos-tfg-tfm)
+* [Noticias](https://github.com/FPGAwars/icestudio-blocks/wiki#noticias)  
 * [Colecciones](#colecciones) 
 * [Iconos](#iconos)
 * [Fábrica de bloques](#f%C3%A1brica-de-bloques)
