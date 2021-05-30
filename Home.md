@@ -48,6 +48,7 @@
 
 # Colecciones
 
+* [iceK](https://github.com/FPGAwars/iceK): ([iceK wiki](https://github.com/FPGAwars/iceK/wiki))
 * [iceRok](https://github.com/FPGAwars/iceRok). Analizador lógico: captura de señales
 * [iceMeasure](https://github.com/FPGAwars/iceMeasure). Medición de ciclos y tiempos en tus circuitos
 * [iceFF](https://github.com/FPGAwars/iceFF). Biestables
