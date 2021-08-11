@@ -52,6 +52,7 @@
 * [iceRok](https://github.com/FPGAwars/iceRok). Analizador lógico: captura de señales
 * [iceMeasure](https://github.com/FPGAwars/iceMeasure). Medición de ciclos y tiempos en tus circuitos
 * [iceFF](https://github.com/FPGAwars/iceFF). Biestables
+* [Arithmetic Blocks](https://github.com/SiccoDwars/Icestudio-ArithmeticBlocks), by SiccoDwars 
 * [iceMem](https://github.com/FPGAwars/iceMem). Memorias y registros
 * [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi). Es la colección más actualizada, con los bloques de los tutoriales y los cuadernos técnicos 
 * [stdio](https://github.com/FPGAwars/Collection-stdio). Entrada/salida hardware
