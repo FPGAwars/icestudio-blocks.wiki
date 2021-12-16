@@ -14,7 +14,7 @@
   * [Tablas](#tablas)
   * [Bloques cursos](#bloques-cursos)
 
-# Cursos
+# Cursos, vídeos y tutoriales
 
 * [Como realizar circuito digital con FPGA y ICESTUDIO muy facil (Clase 15)](https://www.youtube.com/watch?v=gROVNLvCQz0). ACADENAS. Vídeo Youtube
 * [ES 4 Lab 0: Introduction to icestudio + FPGA](https://www.youtube.com/watch?v=gPnP_tuey6s). Inglés. Placa: Upduino 3.0
