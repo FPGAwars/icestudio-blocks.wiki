@@ -16,6 +16,7 @@
 
 # Cursos
 
+* [Como realizar circuito digital con FPGA y ICESTUDIO muy facil (Clase 15)](https://www.youtube.com/watch?v=gROVNLvCQz0). ACADENAS. Vídeo Youtube
 * [ES 4 Lab 0: Introduction to icestudio + FPGA](https://www.youtube.com/watch?v=gPnP_tuey6s). Inglés. Placa: Upduino 3.0
 * [Tutorial de Electrónica digital para makers con FPGAs Libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). Videotutoriales muy sencillos para inciarse en el mundo de la electrónica digital, sintetizando circuitos con Icestudio desde el primer momento
 * [Cuadernos técnicos sobre FPGAs libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
