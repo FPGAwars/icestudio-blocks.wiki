@@ -26,6 +26,7 @@
 
 # Artículos científicos, TFG, TFM
 
+* TFG: **Entrenador para FPGAs con microcontrolador**. Julio Díez Tomillo**. 2020. ([Acceso](http://uvadoc.uva.es/handle/10324/42480))
 * Saiz-Vela, P. Fontova, T. Pallejá, M. Tresanchez, J. A. Garriga and C. Roig, [A low-cost development platform to design digital circuits on FPGAs using open-source software and hardware tools](https://ieeexplore.ieee.org/document/9163730) 2020 XIV Technologies Applied to Electronics Teaching Conference (TAEE), Porto, Portugal, 2020, pp. 1-8, doi: 10.1109/TAEE46915.2020.9163730
 * López-Toledo, E. (2019). **Módulo 4 servomotores, velocidades y posiciones variables mediante FPGA iCEstick Evaluation Kit**. Revista del Centro de Graduados e Investigación. Instituto Tecnológico de Mérida, 34(80),07-11 ([PDF](https://drive.google.com/file/d/1kDwIVlzdI_uUjUS9w7x4nohl6HoHuchd/view))
 * CHAVARRÍA-DOMÍNGUEZ, Benjamín, CHAVARRÍA-DOMÍNGUEZ, Fernando, JIMENEZ-SILVA, J. Isidro y ALVAREZ-MARTINEZ, Luis F. [Desarrollo y programación de señales de conmutación para inversor trifásico basadas en técnicas SPWM e implantadas en una FPGA](https://www.ecorfan.org/spain/researchjournals/Tecnologia_Informatica/vol3num8/Revista_de_Tecnolog%C3%ADa_Inform%C3%A1tica_V3_N8_4.pdf). Revista de Tecnología Informática. 2019. 3-8: 17-23. Centro Nacional de Investigación y Desarrollo Tecnológico, Departamento de Ingeniería Electrónica. México
